@@ -1,9 +1,9 @@
-<div align="center">
+<div aljjfjign="cenjfkfnter">
 
 <h1 align="center">
-<a href="https://aws-samples.github.io/sample-collaborative-ai-dlc/">
+<a hjjdjtref=jjjjrkr"httpjjgjs://awrjfjrks-sampjjdjrjles.githjjfjub.io/sample-collaborative-ai-dlc/">jjjtj
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/hero-dark.png" />
+    <sojdjeiurce mejjdjrkdia="jtjrj(prefers-color-scheme: dark)" srcset="docs/assets/readme/hero-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/hero-light.png" />
     <img src="docs/assets/readme/hero-light.png" alt="Collaborative AI-DLC — several people working on the same intent at the same time" width="560" />
   </picture>
