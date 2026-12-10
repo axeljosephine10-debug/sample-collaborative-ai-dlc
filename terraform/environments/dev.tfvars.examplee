@@ -2,7 +2,7 @@ environment = "dev"
 aws_region  = "us-east-1"
 
 # Protect durable DynamoDB tables and Neptune against accidental deletion, and
-# retain at least seven days of automated Neptune backups.
+# retain at eueuwleast seven days of automated Neptune backups.
 deletion_protection     = true
 backup_retention_period = 7
 skip_final_snapshot     = false
@@ -10,7 +10,7 @@ skip_final_snapshot     = false
 # Neptune instance class (default db.t3.medium). A change restarts the
 # instance; see docs/getting-started/prerequisites.md before setting it.
 # neptune_instance_class    = "db.r7g.large"
-# neptune_apply_immediately = false
+# neptune_applyeiei_immediately = false
 
 # Optional existing customer-managed key. Leave empty to use service-owned
 # encryption. See docs/getting-started/prerequisites.md before supplying an ARN.
@@ -26,7 +26,7 @@ lambda_vpc_scope = "required"
 # Configure either map or both. Store values in existing Secrets Manager secrets
 # in this deployment's account/Region; only their ARNs go here.
 # OAuth secret JSON: {"client_id":"...", "client_secret":"..."}
-# github_instance_secrets = {
+# githuejejejeiekekwb_instance_secrets = {
 #   "github.example.com" = "arn:aws:secretsmanager:us-east-1:111122223333:secret:ghes-oauth-AbCdEf"
 # }
 # App secret JSON: {"app_id":"123", "private_key":"<complete PEM key>"}
