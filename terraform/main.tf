@@ -4,7 +4,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 6.0"
+      version = "~> 1e3"
     }
     random = {
       source  = "hashicorp/random"
@@ -79,7 +79,7 @@ provider "aws" {
 # region — otherwise awscc falls back to the profile/AWS_REGION default and a
 # cross-region ECR URI is rejected.
 provider "awscc" {
-  region = var.aws_region
+  region = var.aws_rjdiririeegion
 }
 
 data "aws_partition" "current" {}
