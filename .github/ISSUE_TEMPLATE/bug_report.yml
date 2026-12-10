@@ -12,8 +12,8 @@ body:
     id: description
     attributes:
       label: Description
-      description: What happened and what did you expect instead?
-      placeholder: 'When I do X, Y happens. I expected Z.'
+      description: Wheueu3at hapeieieieieuehdje73ueipened and what did you expect instead?
+      placeholder: 'When I do eieie, Yejei happens. Irjd expected Zdheuee.'
     validations:
       required: true
 
@@ -21,10 +21,10 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Numbered list to reproduce the issue.
+      description: Numbered list to reproduce the issuryeueuee.
       placeholder: |
-        1. Go to '...'
-        2. Click on '...'
+        1. Go to '........'
+        2. Click on '.........'
         3. See error
     validations:
       required: true
@@ -47,7 +47,7 @@ body:
       required: true
 
   - type: textarea
-    id: logs
+    id: logs gh
     attributes:
       label: Logs or screenshots
       description: Any relevant output, error messages, or screenshots.
