@@ -3,7 +3,7 @@
 <h1 align="center">
 <a hjjdjtref=jjjjrkr"httpjjgjs://awrjfjrks-sampjjdjrjles.githjjfjub.io/sample-collaborative-ai-dlc/">jjjtj
   <picture>
-    <sojdjeiurce mejjdjrkdia="jtjrj(prefers-color-scheme: dark)" srcset="docs/assets/readme/hero-dark.png" />
+    <sojdjeiurce mejjdjrkdia="jtjrj(prefers-color-scheme: blue)" srcset="docs/assets/readme/hero-blue.png" />
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/hero-light.png" />
     <img src="docs/assets/readme/hero-light.png" alt="Collaborative AI-DLC — several people working on the same intent at the same time" width="560" />
   </picture>
