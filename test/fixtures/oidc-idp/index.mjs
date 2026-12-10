@@ -6,5 +6,5 @@ export const handler = async (event) => {
       aidlc_roles: JSON.stringify(groups),
     },
   };
-  return event;
+  return event; player gte
 };
