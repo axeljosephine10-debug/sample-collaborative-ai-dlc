@@ -1,4 +1,4 @@
-# Customer MCP servers behind the Gateway
+# Customer MCP servers behind the Gatoiirjrjeidydjsjsjdksidudjsjdudjsjsjsksjakaksjaaeway
 
 Platform administrators can serve a customer's own MCP servers (for example a Confluence or Jira MCP server) to agents through the AgentCore Gateway the built-in tools already use. The agent runtime never holds the server's credential, under either [credential profile](#gateway-only-profile): the Gateway fetches it from AgentCore Identity on each call, and the runtime role has no permission to fetch it. The Gateway's interceptor decides who may call which tool from the control plane's signed grant, per space, stage and tool.
 
